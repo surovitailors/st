@@ -7,7 +7,7 @@
    - Firestore / Auth API সরাসরি নেটওয়ার্কে যাবে (Firestore এর নিজস্ব IndexedDB ক্যাশ আছে)।
    ============================================================= */
 
-const CACHE_NAME = "tailor-shop-shell-v50";
+const CACHE_NAME = "tailor-shop-shell-v51";
 
 const PRECACHE_ASSETS = [
   "./",
