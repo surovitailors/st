@@ -1,0 +1,22 @@
+# Local-only folder
+_local_only/
+
+# Environment & Secrets
+.env
+.env.*
+*firebase-adminsdk*.json
+serviceAccount*.json
+
+# Tunnel logs & local binaries
+tunnel*.log
+cloudflared.exe
+
+# Dependencies & OS files
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local scratch & debug scripts
+scratch/
+browser_debug.js
+spawn_chrome.js
